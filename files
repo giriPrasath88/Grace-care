@@ -1,0 +1,91 @@
+// app/page.tsx
+import { Footer } from "@/components/footer";
+import { Acknowledgement } from "@/components/acknowledgement";
+import { Reveal } from "@/components/reveal";
+
+export default function Page() {
+  return (
+    <main>
+      {/* rest of code here */}
+      <Reveal>
+        <Acknowledgement />
+      </Reveal>
+      <Footer />
+    </main>
+  );
+}
+
+// app/about/page.tsx
+import { Footer } from "@/components/footer";
+
+export default function AboutPage() {
+  return (
+    <main>
+      {/* rest of code here */}
+      <section>
+        {/* content here */}
+      </section>
+      <Footer />
+    </main>
+  );
+}
+
+// app/services/page.tsx
+import { Footer } from "@/components/footer";
+import ServicesSection from "@/components/services-section";
+
+export default function ServicesPage() {
+  return (
+    <main>
+      {/* rest of code here */}
+      <ServicesSection />
+      <Footer />
+    </main>
+  );
+}
+
+// app/services/[slug]/page.tsx
+import { Footer } from "@/components/footer";
+
+export default function ServiceSlugPage() {
+  return (
+    <main>
+      {/* rest of code here */}
+      <section>
+        {/* content here */}
+      </section>
+      <Footer />
+    </main>
+  );
+}
+
+// app/acknowledgement/page.tsx
+import { Footer } from "@/components/footer";
+import { Acknowledgement } from "@/components/acknowledgement";
+import { Reveal } from "@/components/reveal";
+
+export default function AcknowledgementPage() {
+  return (
+    <main>
+      <Reveal>
+        <Acknowledgement />
+      </Reveal>
+      <Footer />
+    </main>
+  );
+}
+
+// app/contact/ContactPageClient.tsx
+import { Footer } from "@/components/footer";
+
+export default function ContactPageClient() {
+  return (
+    <main>
+      {/* rest of code here */}
+      <section>
+        {/* contact form here */}
+      </section>
+      <Footer />
+    </main>
+  );
+}
